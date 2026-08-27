@@ -1,0 +1,11 @@
+{
+  "name": "totoro-ext-api-client-preview",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "deploy": "gh-pages -d dist -b public"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
